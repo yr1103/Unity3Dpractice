@@ -10,12 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 884e2659ec69ed944a1d1d80cbffd790, type: 3}
-  m_Name: GoblinStats
+  m_Name: OwlStats
   m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
-  _id: 1
-  _name: "\uACE0\uBE14\uB9B0"
-  _maxHP: 50
-  _detectRange: 80
-  _attackRange: 30
-  _speed: 4.5
-  _attackValue: 10
+  _id: 4
+  _name: Owl
+  _maxHP: 500
+  _detectRange: 20
+  _attackRange: 3
+  _speed: 5
+  _attackValue: 100

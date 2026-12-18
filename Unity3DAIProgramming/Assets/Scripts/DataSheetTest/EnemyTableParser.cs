@@ -19,10 +19,10 @@ public class EnemyTableParser : MonoBehaviour
     /// <param name="id">고유 키 값</param>
     /// <param name="data">찾은 적 데이터</param>
     /// <returns></returns>
-    public bool TryGetEnemy(int id, out EnemyData data)
-    {
-        return _enemyDatas.TryGetValue(id, out data);
-    }
+    // public bool TryGetEnemy(int id, out EnemyData data)
+    // {
+    //     return _enemyDatas.TryGetValue(id, out data);
+    // }
     
     // 파싱
     private void LoadTable()
@@ -66,7 +66,7 @@ public class EnemyTableParser : MonoBehaviour
 
             name = cells[1];
 
-            _enemyDatas[id] = new EnemyData(
+            _enemyStatsList[i].SetData(
                 id,
                 name, 
                 maxHp,

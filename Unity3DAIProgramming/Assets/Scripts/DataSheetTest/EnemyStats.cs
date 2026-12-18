@@ -18,5 +18,16 @@ public class EnemyStats : ScriptableObject
     public float AttackRange => _attackRange;
     public float Speed => _speed;
     public int AttackValue => _attackValue;
-    
+
+    public void SetData(int id, string name, int maxHP, float detectRange, float attackRange, float speed, int attackValue)
+        {
+            _id = id;
+            _name = name;
+            _maxHP = maxHP;
+            _detectRange = detectRange;
+            _attackRange = attackRange;
+            _speed = speed;
+            _attackValue = attackValue;
+
+        }
 }

@@ -11,9 +11,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ab334e2e-886b-428d-a5a7-759b9bad147b" name="변경" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Unity3DAIProgramming/.idea/indexLayout.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Unity3DAIProgramming/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Unity3DAIProgramming/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/DataSheetTest.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/DataSheetTest.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DataSheetTest/Enemy.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DataSheetTest/Enemy.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Tables/GoblinStats.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Tables/GoblinStats.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DataSheetTest/EnemyStats.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DataSheetTest/EnemyStats.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/DataSheetTest/EnemyTableParser.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DataSheetTest/EnemyTableParser.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -43,61 +45,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.001688549279898174" />
-      <entry key="MS500" value="0.2789441885930986" />
-      <entry key="S2" value="0.8732933019483793" />
-      <entry key="S5" value="2.4038980736192657" />
-      <entry key="S10" value="4.556958175957691" />
-      <entry key="S30" value="7.594916473469538" />
-      <entry key="S60" value="8.921208298993346" />
-      <entry key="M2" value="10.968743932973565" />
-      <entry key="M5" value="17.614001358080152" />
-      <entry key="M10" value="24.679130294025434" />
-      <entry key="M15" value="29.463257510563526" />
-      <entry key="M30" value="57.431775861061524" />
-      <entry key="H1" value="179.75893757459303" />
-      <entry key="H2" value="446.62415611587215" />
-      <entry key="H4" value="785.2747577558117" />
-      <entry key="D1" value="1354.8697011668169" />
-      <entry key="W1" value="1499.960063248851" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000007999663" />
+      <entry key="S5" value="1.0002664446066423" />
+      <entry key="S10" value="1.0486690871387063" />
+      <entry key="S30" value="5.711371921920746" />
+      <entry key="S60" value="20.713957273584604" />
+      <entry key="M2" value="45.793136654309215" />
+      <entry key="M5" value="81.05539502751091" />
+      <entry key="M10" value="103.71817582031905" />
+      <entry key="M15" value="115.13728978681567" />
+      <entry key="M30" value="148.45043527999837" />
+      <entry key="H1" value="268.8498578442343" />
+      <entry key="H2" value="533.8482571196487" />
+      <entry key="H4" value="875.1034177653612" />
+      <entry key="D1" value="1455.5692701207972" />
+      <entry key="W1" value="1604.2810463049416" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000000152142663" />
-      <entry key="MS500" value="1.0273580166376064" />
-      <entry key="S2" value="1.489326851945813" />
-      <entry key="S5" value="2.162370307495693" />
-      <entry key="S10" value="2.7565329039156943" />
-      <entry key="S30" value="3.476443119550647" />
-      <entry key="S60" value="3.898741065620143" />
-      <entry key="M2" value="4.833055609754954" />
-      <entry key="M5" value="6.894108903756652" />
-      <entry key="M10" value="8.45563834838542" />
-      <entry key="M15" value="9.457599642293891" />
-      <entry key="M30" value="15.32823611759693" />
-      <entry key="H1" value="40.63550226560952" />
-      <entry key="H2" value="101.314823732895" />
-      <entry key="H4" value="185.35200994588254" />
-      <entry key="D1" value="335.59172411482444" />
-      <entry key="W1" value="374.91075484260483" />
+      <entry key="MS100" value="1.131702908377971E-160" />
+      <entry key="MS500" value="1.0645683739193335E-32" />
+      <entry key="S2" value="1.660117047223344E-8" />
+      <entry key="S5" value="0.0014275519937871073" />
+      <entry key="S10" value="0.06536570390007256" />
+      <entry key="S30" value="0.9566633624684096" />
+      <entry key="S60" value="2.240604169480441" />
+      <entry key="M2" value="4.205686128490433" />
+      <entry key="M5" value="8.151196747347278" />
+      <entry key="M10" value="11.503186429979214" />
+      <entry key="M15" value="13.401536703992715" />
+      <entry key="M30" value="19.893334522470838" />
+      <entry key="H1" value="44.57197469037402" />
+      <entry key="H2" value="104.55228425490506" />
+      <entry key="H4" value="188.913724229326" />
+      <entry key="D1" value="341.55192482845257" />
+      <entry key="W1" value="381.74470756765425" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0029597919544076387" />
-      <entry key="MS500" value="0.426749773711235" />
-      <entry key="S2" value="1.6544951045665557" />
-      <entry key="S5" value="3.9827098724445005" />
-      <entry key="S10" value="6.877061538160384" />
-      <entry key="S30" value="10.866073650008518" />
-      <entry key="S60" value="12.702108090893896" />
-      <entry key="M2" value="15.728242709562712" />
-      <entry key="M5" value="24.46523834690184" />
-      <entry key="M10" value="33.10789191993527" />
-      <entry key="M15" value="38.90053685818887" />
-      <entry key="M30" value="72.74231155128867" />
-      <entry key="H1" value="220.36889824914022" />
-      <entry key="H2" value="547.9062940144798" />
-      <entry key="H4" value="970.5964324818322" />
-      <entry key="D1" value="1690.4520796624436" />
-      <entry key="W1" value="1874.8693195130356" />
+      <entry key="MS100" value="0.003472041723306915" />
+      <entry key="MS500" value="0.32219365762125385" />
+      <entry key="S2" value="0.7534063097312022" />
+      <entry key="S5" value="0.8943385794229721" />
+      <entry key="S10" value="1.051542336796869" />
+      <entry key="S30" value="6.5895708445418615" />
+      <entry key="S60" value="22.8532333360271" />
+      <entry key="M2" value="49.89708354576132" />
+      <entry key="M5" value="89.13071904722169" />
+      <entry key="M10" value="115.17002870278284" />
+      <entry key="M15" value="128.4997261791969" />
+      <entry key="M30" value="168.31583947449658" />
+      <entry key="H1" value="313.39160361239794" />
+      <entry key="H2" value="638.3657428927871" />
+      <entry key="H4" value="1063.9857014163078" />
+      <entry key="D1" value="1797.111599621561" />
+      <entry key="W1" value="1986.024216133139" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -109,29 +111,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Attach to Unity Editor.Unity 에디터에 연결.executor": "Debug",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "1022/scriptable-object",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Attach to Unity Editor.Unity 에디터에 연결.executor&quot;: &quot;Debug&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;1022/scriptable-object&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Attach to Unity Editor.Unity 에디터에 연결">
     <configuration name="유닛 테스트(배치 모드)" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.9f1\Editor\Unity.exe" />
